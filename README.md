@@ -2,6 +2,9 @@
 
 Bu proje, afet durumlarında yardım talepleri ve kaynak yönetimi için geliştirilmiş bir web uygulamasıdır.
 
+<img width="1911" height="985" alt="{F8D33813-7DC8-4A68-A780-9D204B188055}" src="https://github.com/user-attachments/assets/6f712298-775f-41e5-823d-f53fefd85f64" />
+
+
 ## Teknolojiler
 
 - **Frontend**: React + Redux + Tailwind CSS + Vite
